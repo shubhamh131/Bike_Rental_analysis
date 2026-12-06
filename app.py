@@ -56,7 +56,7 @@ h1, h2, h3 { font-family: 'Space Grotesk', sans-serif !important; }
 }
 .hero-number {
     font-family: 'Space Grotesk', sans-serif;
-    font-size: 6rem;
+    font-size: 6rem !important;
     font-weight: 700;
     line-height: 1;
     color: #C6F432;
